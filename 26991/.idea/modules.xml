@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/ASSIGNMENT.iml" filepath="$PROJECT_DIR$/ASSIGNMENT.iml" />
+      <module fileurl="file://$PROJECT_DIR$/AttendanceManagementSystem/AttendanceManagementSystem.iml" filepath="$PROJECT_DIR$/AttendanceManagementSystem/AttendanceManagementSystem.iml" />
+      <module fileurl="file://$PROJECT_DIR$/FlightBoookingSystem/FlightBoookingSystem.iml" filepath="$PROJECT_DIR$/FlightBoookingSystem/FlightBoookingSystem.iml" />
+      <module fileurl="file://$PROJECT_DIR$/PayrollManagementSystem/PayrollManagementSystem.iml" filepath="$PROJECT_DIR$/PayrollManagementSystem/PayrollManagementSystem.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ProcurementManagementSsytem/ProcurementManagementSsytem.iml" filepath="$PROJECT_DIR$/ProcurementManagementSsytem/ProcurementManagementSsytem.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Stock Management System/Stock Management System.iml" filepath="$PROJECT_DIR$/Stock Management System/Stock Management System.iml" />
+    </modules>
+  </component>
+</project>
